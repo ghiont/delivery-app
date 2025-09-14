@@ -1,0 +1,1 @@
+import React from 'react'; import { View, Text } from 'react-native'; export default function ActiveJobScreen(){ return (<View><Text>Active Job</Text></View>)}
